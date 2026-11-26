@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <div class="logo">
+        <h2>&lt;/&gt; Adil<span>Dev</span></h2>
+      </div>
+      <ul class="nav-links">
+        <li><a class="home" href="#home">Home</a></li>
+        <li><a href="About">About</a></li>
+        <li><a href="#Services">Services</a></li>
+        <li><a href="#Contact">Contact</a></li>
+      </ul>
+      <button>Get Started</button>
+      <button id="themeToggle">🌙</button>
+    </nav>
+  </header>
+  <!-- Hero Section -->
+   <section id="home">
+    <div class="hero-content">
+      <h4>Web Developer</h4>
+      <h1>Hi, I'm <span>Adil</span></h1>
+      <p>I build modern and responsive websites
+            using HTML, CSS and JavaScript.</p>
+            <div class="hero-buttons">
+              <button>View Projects</button>
+              <button>Contact Me</button>
+            </div>
+    </div>
+    <div class="hero-image">
+      <img src="portfolio.jpg" alt="Developer laptop">
+    </div>
+
+   </section>
+   <!-- About Section -->
+    <section id="about">
+      <h2>About ME</h2>
+      <p>
+        I am a passionate beginner Web Developer.
+        I love creating modern and beautiful websites.
+      </p>
+    </section>
+    <!-- Services Section -->
+     <section id="Services">
+      <h2>My Services</h2>
+      <div class="service-card">
+      <h3>Web Development</h3>
+      <p>I create responsive websites.</p>
+      </div>
+     </section>
+     <!-- Contact Section -->
+      <section id="contact">
+        <h2>Contact Me</h2>
+        <form id="contactForm" novalidate>
+          <input type="text" id="userName" placeholder="Your Name">
+          <input type="email" id="userEmail" placeholder="Your Email">
+          <textarea id="userMessage" placeholder="Your Message"></textarea>
+          <button type="submit">Send Message</button>
+        <p id="formMessage"></p>
+        </form>
+      </section>
+      <footer>
+        <p>© 2026 AdilDev. All Rights Reserved.</p>
+      </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

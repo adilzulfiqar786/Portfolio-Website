@@ -1,0 +1,394 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body {
+    font-family: Arial,sans-serif;
+    background-color: #ffffff;
+    color: #222222;
+}
+.logo h2 {
+    font-size: 35px;
+    font-weight: bold;
+    color: #222222;
+    letter-spacing: -1px;
+}
+.logo span{
+    color:#7138d8;
+}
+/* Navbar Styling */
+header {
+    width: 80%;
+    padding: 2px 8%;
+    background-color: #ffffff;
+}
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Navigation Links */
+.nav-links {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+}
+
+
+.nav-links li a{
+    color: #333333;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 500;
+}
+/* Get Started Button */
+nav button {
+    background-color: #7138d8;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 15px;
+    margin-top: 10px;
+}
+
+/* Hero Section */
+
+#home {
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 60px 8%;
+    background: linear-gradient(
+        120deg,
+        #ffffff,
+        #f1eaff
+    );
+}
+
+/* Hero Content */
+
+.hero-content {
+    width: 50%;
+}
+
+.hero-content h4 {
+    display: inline-block;
+    color: #4b16a8;
+    background-color: #eee0ff;
+    font-size: 20px;
+    padding: 12px 25px;
+    border-radius: 18px;
+    margin-bottom: 25px;
+}
+
+.hero-content h1 {
+    color: #222222;
+    font-size: 65px;
+    margin-bottom: 20px;
+}
+.hero-content span{
+    color: #7138d8;
+}
+
+.hero-content p {
+    font-size: 17px;
+    color: #666666;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+/* Hero Buttons */
+
+.hero-buttons button {
+    padding: 13px 25px;
+    margin-right: 12px;
+    border: none;
+    border-radius: 8px;
+    background-color: #7138d8;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+/* Second Button */
+
+.hero-buttons button:last-child {
+    background-color: transparent;
+    color: #7138d8;
+    border: 2px solid #7138d8;
+}
+
+/* Hero Image */
+
+.hero-image {
+    width: 45%;
+    text-align: center;
+}
+
+.hero-image img {
+    width: 100%;
+    max-width: 500px;
+    border-radius: 15px;
+    object-fit: cover;
+}
+
+/* About Section */
+
+#about {
+    padding: 80px 8%;
+    text-align: center;
+    background-color: #f8f5ff;
+}
+
+#about h2 {
+    font-size: 35px;
+    color: #7138d8;
+    margin-bottom: 20px;
+}
+
+#about p {
+    font-size: 17px;
+    color: #666666;
+    line-height: 1.8;
+    max-width: 650px;
+    margin: auto;
+}
+/* Services Section */
+
+#Services {
+    padding: 80px 8%;
+    text-align: center;
+    background-color: #f8f5ff;
+}
+#Services h2 {
+    font-size: 35px;
+    color: #7138d8;
+    margin-bottom: 30px;
+}
+/* Service Card */
+.service-card {
+    background-color: white;
+    max-width: 350px;
+    margin: auto;
+    padding: 30px;
+    border-radius: 15px;
+   box-shadow:0 5px 20px rgba(0, 0, 0, 0.08);
+   transition: 0.3s;
+}
+.service-card:hover{
+transform: translateY(-8px);
+}
+.service-card h3{
+    font-size: 22px;
+    color:  #7138d8;
+    margin-bottom: 15px;
+}
+.service-card p{
+    color: #666666;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+/* CONTACT SECTION */
+
+#contact {
+    padding: 80px 8%;
+    text-align: center;
+    background-color: #f8f5ff;
+}
+
+#contact h2 {
+    font-size: 35px;
+    color: #7138d8;
+    margin-bottom: 30px;
+}
+
+/* FORM */
+
+#contact form {
+    max-width: 550px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* INPUT FIELDS */
+
+#contact form input {
+    width: 100%;
+    height: 50px;
+    padding: 12px 15px;
+    border: 1px solid #dddddd;
+    border-radius: 8px;
+    font-size: 16px;
+    background-color: white;
+    box-sizing: border-box;
+    outline: none;
+}
+
+/* TEXTAREA */
+
+#contact form textarea {
+    width: 100%;
+    height: 120px;
+    padding: 15px;
+    border: 1px solid #dddddd;
+    border-radius: 8px;
+    font-size: 16px;
+    box-sizing: border-box;
+    resize: vertical;
+    outline: none;
+}
+
+/* FOCUS EFFECT */
+
+#contact form input:focus,
+#contact form textarea:focus {
+    border: 2px solid #7138d8;
+}
+
+/* SEND BUTTON */
+
+#contact form button {
+    width: 100%;
+    padding: 15px;
+    background-color: #7138d8;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+#contact form button:hover {
+    background-color: #5422ad;
+}
+
+/* FOOTER */
+
+footer {
+    background-color: #222222;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+/* Responsive Design */
+
+@media (max-width: 768px) {
+
+    /* Navbar */
+    header {
+        width: 100%;
+        padding: 15px 5%;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .nav-links {
+        gap: 12px;
+        flex-wrap: wrap;
+    }
+
+    /* Hero Section */
+    #home {
+        flex-direction: column;
+        text-align: center;
+        padding: 50px 5%;
+    }
+
+    .hero-content {
+        width: 100%;
+    }
+
+    .hero-content h1 {
+        font-size: 38px;
+    }
+
+    .hero-image {
+        width: 100%;
+        margin-top: 30px;
+    }
+
+    /* About */
+    #about {
+        padding: 50px 5%;
+    }
+
+    /* Services */
+    #Services {
+        padding: 50px 5%;
+    }
+
+    /* Contact */
+    #contact {
+        padding: 50px 5%;
+    }
+
+}
+/* Dark Mode */
+
+body.dark-mode {
+    background-color: #121212;
+    color: white;
+}
+
+body.dark-mode header {
+    background-color: #1e1e1e;
+}
+
+body.dark-mode #home {
+    background: #181818;
+}
+
+body.dark-mode #about,
+body.dark-mode #Services,
+body.dark-mode #contact {
+    background-color: #181818;
+}
+
+body.dark-mode #about p,
+body.dark-mode .service-card p {
+    color: #cccccc;
+}
+
+body.dark-mode .service-card {
+    background-color: #252525;
+}
+
+body.dark-mode .hero-content h1 {
+    color: white;
+}
+
+body.dark-mode .logo h2 {
+    color: white;
+}
+
+body.dark-mode .nav-links a {
+    color: white;
+}
+
+/* Form Error Message */
+
+#formMessage.error {
+    color: #e53935;
+    font-size: 16px;
+    margin-top: 15px;
+}
+
+/* Form Success Message */
+
+#formMessage.success {
+    color: #198754;
+    font-size: 16px;
+    font-weight: bold;
+    margin-top: 15px;
+}
